@@ -112,7 +112,7 @@ Le suivi manuel entraîne des erreurs, une perte de temps et un manque de visibi
 
 ---
 
-## ▶️ Installation et exécution
+##  Installation et exécution
 
 ### Backend
 ```bash
