@@ -1,4 +1,4 @@
-# EspritMaratech2026 – ASTBA Training & Attendance Tracking 🚀
+# EspritMaratech2026 – ASTBA Training & Attendance Tracking 
 
 ##  Hackathon Maratech 2026
 Projet réalisé dans le cadre du Hackathon Maratech (42h), organisé par ESPRIT, au profit de l’**Association Sciences and Technology Ben Arous (ASTBA)**.
